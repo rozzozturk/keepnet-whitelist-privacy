@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy – Keepnet Whitelist Assistant</title>
+  <meta name="description" content="Privacy Policy for the Keepnet Whitelist Assistant Chrome extension." />
+  <style>
+    :root { --text:#0a0a0a; --muted:#6b7280; --border:#e5e7eb; --accent:#0ea5e9; }
+    html, body { height: 100%; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background:#ffffff; }
+    .container { max-width: 800px; margin: 0 auto; padding: 32px 20px; }
+    header { text-align:center; margin-bottom: 24px; }
+    h1 { font-size: 28px; margin: 0 0 8px 0; }
+    .sub { color: var(--muted); font-size: 14px; }
+    h2 { font-size: 20px; margin: 28px 0 12px; }
+    p { line-height: 1.65; margin: 12px 0; }
+    ul { margin: 10px 0 10px 18px; padding: 0; }
+    li { margin: 6px 0; line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card { border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .muted { color: var(--muted); }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  </style>
+  <meta name="robots" content="noindex,follow" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="sub">Keepnet Whitelist Assistant (Chrome Extension)</div>
+      <div class="sub">Last updated: October 20, 2025</div>
+    </header>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>
+        Keepnet Whitelist Assistant helps administrators correctly whitelist Keepnet Labs in Microsoft 365. The
+        extension provides live, step‑by‑step guidance on Microsoft 365 admin pages, optionally captures screenshots
+        as evidence, and generates a local HTML report for compliance and audits.
+      </p>
+      <p>
+        This policy explains what data the extension processes, how it is used, and your choices. The extension is
+        designed to work with minimal data and to keep processing on your device wherever possible.
+      </p>
+    </section>
+
+    <section>
+      <h2>Data We Collect</h2>
+      <p>The extension is built to minimize data collection. It may process the following:</p>
+      <ul>
+        <li><strong>Page context</strong>: current Microsoft 365 admin page URL and relevant on‑page elements to show guidance and highlighting. This processing occurs locally in your browser.</li>
+        <li><strong>User actions</strong>: guide step progress (e.g., current step, completed steps) and clicks on “Capture Screenshot”.</li>
+        <li><strong>Screenshots (optional, on user action)</strong>: images captured from the visible tab when you explicitly request it. These are stored locally and can be exported into the HTML report on your device.</li>
+        <li><strong>Admin email (optional)</strong>: only if you manually provide it for inclusion in the generated report. Not required for core functionality.</li>
+      </ul>
+      <p>The extension does <strong>not</strong> collect passwords or read mailbox content, and it does <strong>not</strong> track general browsing outside the declared Microsoft 365 admin domains.</p>
+    </section>
+
+    <section>
+      <h2>How We Use Data</h2>
+      <ul>
+        <li>Provide live guidance and highlight relevant controls on Microsoft 365 admin pages.</li>
+        <li>Maintain your step progress so you can continue where you left off.</li>
+        <li>Generate a <strong>local</strong> HTML evidence report (screenshots, timestamps, step names, optional admin email) for compliance verification.</li>
+      </ul>
+      <p>We do <strong>not</strong> use your data for advertising or analytics, and we do <strong>not</strong> send data to external servers.</p>
+    </section>
+
+    <section>
+      <h2>Data Storage and Security</h2>
+      <ul>
+        <li>Progress, language preference, and screenshot metadata are stored using <code>chrome.storage.local</code> on your device.</li>
+        <li>Screenshots are saved locally only when you choose to capture them and when you export the HTML report.</li>
+        <li>No data is transmitted to Keepnet Labs or any third party by the extension.</li>
+      </ul>
+      <p class="muted">As with any local data, protect access to your device and browser profile. Consider using OS‑level disk encryption and a strong account password.</p>
+    </section>
+
+    <section>
+      <h2>Data Retention and Deletion</h2>
+      <ul>
+        <li>Local extension data (progress, preferences, screenshot metadata) persists until you clear it or uninstall the extension.</li>
+        <li>To delete: remove the extension, or open <em>chrome://extensions</em> → Manage extension → “Clear data”.</li>
+        <li>Any exported HTML reports and images remain on your device until you delete them.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sharing and Disclosure</h2>
+      <p>
+        We do not sell, rent, or share data with third parties. Data never leaves your device unless <em>you</em> decide to share the generated report with auditors or colleagues. If you optionally include an admin email in the report, it is stored only in the local report file you export.
+      </p>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>activeTab</strong>: show the guide panel and capture screenshots from the active Microsoft 365 admin tab when you request it.</li>
+        <li><strong>storage</strong>: save your language, progress, and screenshot metadata locally.</li>
+        <li><strong>tabs</strong>: navigate between the relevant Microsoft 365 admin pages for each step.</li>
+        <li><strong>downloads</strong>: export the local HTML evidence report upon your request.</li>
+        <li><strong>Host permissions</strong> (<code>admin.microsoft.com</code>, <code>security.microsoft.com</code>, <code>admin.exchange.microsoft.com</code>, <code>portal.office.com</code>): run guidance only on Microsoft 365 admin pages.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact Information</h2>
+      <p>If you have questions about this Privacy Policy or the extension, contact us at <a href="mailto:support@keepnetlabs.com">support@keepnetlabs.com</a>.</p>
+    </section>
+
+    <footer>
+      © 2025 Keepnet Labs. This page is intended to be hosted as a static document (e.g., GitHub Pages) and contains no tracking scripts or remote resources.
+    </footer>
+  </main>
+</body>
+</html>
+
+

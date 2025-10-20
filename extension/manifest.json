@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Keepnet Whitelist Assistant",
+  "version": "1.0.1",
+  "description": "Step-by-step guide for Office 365 whitelist configuration for Keepnet",
+  "permissions": ["activeTab", "storage", "tabs", "scripting", "downloads"],
+  "host_permissions": [
+    "https://admin.microsoft.com/*",
+    "https://security.microsoft.com/*",
+    "https://admin.exchange.microsoft.com/*",
+    "https://portal.office.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://admin.microsoft.com/*",
+        "https://security.microsoft.com/*",
+        "https://admin.exchange.microsoft.com/*",
+        "https://portal.office.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png"
+  }
+}
